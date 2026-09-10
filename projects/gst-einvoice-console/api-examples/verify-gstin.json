@@ -1,0 +1,14 @@
+{
+  "request": {
+    "gstin": "36AABCG1234K1Z5"
+  },
+  "response": {
+    "valid": true,
+    "gstin": "36AABCG1234K1Z5",
+    "legalName": "Goutham Das Jewellers",
+    "stateCode": "36",
+    "taxpayerType": "Regular",
+    "status": "Active",
+    "message": "GSTIN verified successfully"
+  }
+}
